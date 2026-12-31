@@ -37,9 +37,3 @@ I'm a Flutter Developer based in Egypt focused on crafting reliable, well-archit
 | **[Habit Tracking](https://github.com/EsAm1973/Habit-Tracking)** | Daily and weekly habit manager with Google Sign-In, real-time completion tracking, visual weekly progress charts, and scheduled daily reminders. | Flutter, BLoC, Provider, Firebase, FL Chart, Local Notifications |
 | **[Movie App](https://github.com/EsAm1973/Movie-App)** | Movie discovery platform with categories, search, trailer playback, local favorites persistence, user accounts, and light/dark theme switching. | Flutter, Cubit, REST API, SQLite, SharedPreferences |
 | **[Bookly](https://github.com/EsAm1973/book-store)** | Free book browsing and preview application structured with MVVM architecture and powered by the Google Books API. | Flutter, MVVM, Cubit, Dio, GoRouter, GetIt |
-
----
-
-### Let's Connect
-
-Open to **Flutter Developer** opportunities and collaborations — feel free to reach out via [Email](mailto:mohamedesameldin089@gmail.com), [LinkedIn](https://www.linkedin.com/in/mohamed-esam-el-din), or view my [Resume / CV](https://github.com/EsAm1973/EsAm1973/blob/main/Mohamed_Esam_ElDin_CV.pdf).
