@@ -1,6 +1,6 @@
-# Mohamed Esam El-Din
+# Mohamed Esam
 
-**Flutter Developer** · Mansoura, Egypt
+**Flutter Developer** — Building clean, scalable cross-platform mobile applications with Dart & Flutter.
 
 [![Resume / CV](https://img.shields.io/badge/Resume%20%2F%20CV-111827?style=flat&logo=readthedocs&logoColor=white)](https://github.com/EsAm1973/EsAm1973/blob/main/Mohamed_Esam_ElDin_CV.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-esam-4085b524a/)
@@ -8,34 +8,38 @@
 
 ---
 
-Flutter Developer with **2.5+ years of experience** building and shipping production mobile apps for Android and iOS. Published **40+ apps** across Google Play and the App Store — focused on Clean Architecture, Cubit/BLoC, real-time systems, NFC payments, and smooth user experiences.
+### About Me
 
-> For full work experience, education, and project details, view my **[Resume / CV (PDF)](https://github.com/EsAm1973/EsAm1973/blob/main/Mohamed_Esam_ElDin_CV.pdf)**.
-
----
-
-### Core Stack
-
-- **Mobile:** Flutter · Dart · Kotlin *(basic)*
-- **Architecture & State:** Clean Architecture · MVVM · Cubit / BLoC · Provider · `get_it` · `go_router`
-- **Backend & Real-Time:** Firebase · Supabase · REST APIs (`Dio`) · SignalR · SQLite
-- **Native & Release:** NearPay NFC · Bluetooth/Sunmi Printing · Google ML Kit OCR · Fastlane · App Store & Google Play
+I'm a Flutter Developer based in Egypt focused on crafting reliable, well-architected mobile applications from concept to production. I enjoy turning complex requirements—such as real-time communication, AI-powered features, and payment flows—into smooth, responsive user experiences backed by maintainable code.
 
 ---
 
-### Published Apps
+### Tech Stack
 
-- **App Store:** [Al Peno](https://apps.apple.com/us/app/alpeno/id6816671130) · [Sdaym](https://apps.apple.com/us/app/sdaym/id6793859706) · [Ravliot](https://apps.apple.com/us/app/ravliot/id6789034261) · [Mowja](https://apps.apple.com/us/app/mowja/id6807398720)
-- **Google Play:** [Al Hayat 360](https://play.google.com/store/apps/details?id=com.alhayat360.alhayat360app) · [Al Hayat ERP](https://play.google.com/store/apps/details?id=com.alhayaterp.alhayaterpapp)
+| Category | Technologies |
+| :--- | :--- |
+| **Framework & Language** | Flutter, Dart |
+| **State Management** | BLoC, Cubit, Provider |
+| **Architecture & Patterns** | Feature-First, MVVM, Clean Architecture, Dependency Injection (`get_it`), `dartz`, `freezed` |
+| **Backend & Cloud** | Firebase (Auth, Firestore, FCM, Storage), Supabase, REST APIs (`Dio`, `HTTP`) |
+| **Local Storage & Security** | SQLite (`sqflite`), SharedPreferences, Flutter Secure Storage |
+| **Navigation & UI** | `go_router`, Responsive UI (`flutter_screenutil`), Localization (`intl`), Lottie, Rive, `fl_chart` |
+| **Integrations** | ZEGOCLOUD (Voice/Video Calls), PayPal, MyFatoorah, Push & Local Notifications, Google/Facebook Auth |
 
 ---
 
-### Featured Open-Source Projects
+### Featured Projects
 
-- **[Mazraaty](https://github.com/EsAm1973/Mazraaty)** — Smart agriculture app with CNN plant-disease detection, AI plant assistant, and in-app payments.
-- **[ChatBox](https://github.com/EsAm1973/ChatBox-App)** — Real-time messaging and voice/video calling app built with Firebase, Supabase, and ZEGOCLOUD.
-- **[Habit Tracking](https://github.com/EsAm1973/Habit-Tracking)** — Daily & weekly habit manager with Google Auth, visual progress charts, and daily reminders.
+| Project | Overview | Key Stack |
+| :--- | :--- | :--- |
+| **[Mazraaty](https://github.com/EsAm1973/Mazraaty)** | Smart agricultural companion featuring AI-powered plant disease detection, interactive AI plant assistant, plant library, disease history tracking, and payment integration. | Flutter, BLoC/Cubit, Dio, GoRouter, GetIt, SQLite, PayPal, MyFatoorah |
+| **[ChatBox](https://github.com/EsAm1973/ChatBox-App)** | Cross-platform real-time messaging app supporting text, media, and voice notes, ZEGOCLOUD calling with call history, push notifications, and customizable user profiles. | Flutter, BLoC/Cubit, Firebase, Supabase, ZEGOCLOUD, GoRouter, GetIt |
+| **[Habit Tracking](https://github.com/EsAm1973/Habit-Tracking)** | Daily and weekly habit manager with Google Sign-In, real-time completion tracking, visual weekly progress charts, and scheduled daily reminders. | Flutter, BLoC, Provider, Firebase, FL Chart, Local Notifications |
+| **[Movie App](https://github.com/EsAm1973/Movie-App)** | Movie discovery platform with categories, search, trailer playback, local favorites persistence, user accounts, and light/dark theme switching. | Flutter, Cubit, REST API, SQLite, SharedPreferences |
+| **[Bookly](https://github.com/EsAm1973/book-store)** | Free book browsing and preview application structured with MVVM architecture and powered by the Google Books API. | Flutter, MVVM, Cubit, Dio, GoRouter, GetIt |
 
 ---
 
-Open to **Flutter Developer** opportunities and freelance collaborations — **[mohamedesameldin089@gmail.com](mailto:mohamedesameldin089@gmail.com)**
+### Let's Connect
+
+Open to **Flutter Developer** opportunities and collaborations — feel free to reach out via [Email](mailto:mohamedesameldin089@gmail.com), [LinkedIn](https://www.linkedin.com/in/mohamed-esam-4085b524a/), or view my [Resume / CV](https://github.com/EsAm1973/EsAm1973/blob/main/Mohamed_Esam_ElDin_CV.pdf).
