@@ -3,7 +3,7 @@
 **Flutter Developer** — Building clean, scalable cross-platform mobile applications with Dart & Flutter.
 
 [![Resume / CV](https://img.shields.io/badge/Resume%20%2F%20CV-111827?style=flat&logo=readthedocs&logoColor=white)](https://github.com/EsAm1973/EsAm1973/blob/main/Mohamed_Esam_ElDin_CV.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-esam-4085b524a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-esam-el-din)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mohamedesameldin089@gmail.com)
 
 ---
@@ -42,4 +42,4 @@ I'm a Flutter Developer based in Egypt focused on crafting reliable, well-archit
 
 ### Let's Connect
 
-Open to **Flutter Developer** opportunities and collaborations — feel free to reach out via [Email](mailto:mohamedesameldin089@gmail.com), [LinkedIn](https://www.linkedin.com/in/mohamed-esam-4085b524a/), or view my [Resume / CV](https://github.com/EsAm1973/EsAm1973/blob/main/Mohamed_Esam_ElDin_CV.pdf).
+Open to **Flutter Developer** opportunities and collaborations — feel free to reach out via [Email](mailto:mohamedesameldin089@gmail.com), [LinkedIn](https://www.linkedin.com/in/mohamed-esam-el-din), or view my [Resume / CV](https://github.com/EsAm1973/EsAm1973/blob/main/Mohamed_Esam_ElDin_CV.pdf).
